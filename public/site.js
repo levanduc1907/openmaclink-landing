@@ -79,3 +79,6 @@ new IntersectionObserver(([e]) => { const start = e.isIntersecting && !shown; sh
 strip.addEventListener('pointerdown', (e) => { held = e.clientX; speed = 0; strip.setPointerCapture(e.pointerId); });
 strip.addEventListener('pointermove', (e) => { if (held === null) return; speed = e.clientX - held; x += speed; held = e.clientX; });
 for (const end of ['pointerup', 'pointercancel']) strip.addEventListener(end, () => { held = null; });
+
+// The link under the download opens its answer.
+document.querySelector('a[href="#verify"]').addEventListener('click', () => { document.getElementById('verify').open = true; });
