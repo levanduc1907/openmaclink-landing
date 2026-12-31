@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenMacLink: your Android phone, on your Mac</title>
+<meta name="description" content="Read notifications, answer texts, save photos and use your Android phone's screen from your Mac.">
+<meta property="og:title" content="OpenMacLink">
+<meta property="og:description" content="Your Android phone, on your Mac.">
+<link rel="icon" href="favicon.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="#top"><img src="img/icon.webp" width="256" height="256" alt="">OpenMacLink</a>
+  <nav aria-label="Main">
+    <a class="link" href="#inside">Inside</a>
+    <a class="link" href="#screen">Screen</a>
+    <a class="link" href="#setup">Setup</a>
+    <a class="link" href="#questions">Questions</a>
+    <a class="link" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1 class="display"><span data-rise>Your phone,</span> <span data-rise style="--i:1">on your Mac</span></h1>
+      <p class="lead" data-rise style="--i:2">OpenMacLink puts your Android phone’s notifications, texts, photos, files and screen in one Mac window.</p>
+      <p class="actions" data-rise style="--i:3">
+        <a class="button" href="download/OpenMacLink.dmg" download>Download for Mac</a>
+        <a class="link-plain" href="download/OpenMacLink.apk" download>Get the Android app</a>
+      </p>
+    </div>
+    <div class="stage">
+      <div class="opening"><img class="window" src="img/notifications.webp" width="2160" height="1360" fetchpriority="high" alt="OpenMacLink on a Mac: a missed call and two texts from a Pixel 9, with a reply field under each text"></div>
+      <img class="handset" src="img/live.webp" width="720" height="1614" fetchpriority="high" data-rise style="--i:5" alt="The phone’s own home screen, live in a small Mac window">
+    </div>
+  </section>
+
+  <section class="inside wrap section" id="inside">
+    <h2 class="head" data-reveal>Pick a tab, see your phone</h2>
+    <div class="tabs" role="tablist" aria-label="What OpenMacLink shows">
+      <button role="tab" id="t-photos" aria-controls="view" aria-selected="true" data-img="photos" data-fact="Newest first. Hold and drag to select many, then save them all to your Mac.">Photos</button>
+      <button role="tab" id="t-messages" aria-controls="view" aria-selected="false" tabindex="-1" data-img="messages" data-fact="Read and send SMS from your own number, with names from your contacts. Your carrier’s prices apply.">Messages</button>
+      <button role="tab" id="t-notifications" aria-controls="view" aria-selected="false" tabindex="-1" data-img="notifications" data-fact="Reply where the app allows it, open one on the phone, or clear it from both.">Notifications</button>
+      <button role="tab" id="t-files" aria-controls="view" aria-selected="false" tabindex="-1" data-img="files" data-fact="Browse the phone’s storage and copy files in both directions. The back button on your mouse works.">Files</button>
+      <button role="tab" id="t-calls" aria-controls="view" aria-selected="false" tabindex="-1" data-img="call" data-fact="See who is calling, then answer or decline. You talk on the phone itself.">Calls</button>
+      <button role="tab" id="t-apps" aria-controls="view" aria-selected="false" tabindex="-1" data-img="apps" data-fact="Every app on the phone. Click one and it opens there.">Apps</button>
+    </div>
+    <div class="view" id="view" role="tabpanel" aria-labelledby="t-photos">
+      <img id="shot" src="img/photos.webp" width="2160" height="1360" alt="The Photos tab on the Mac">
+      <p id="fact" aria-live="polite">Newest first. Hold and drag to select many, then save them all to your Mac.</p>
+    </div>
+  </section>
+
+  <section class="screen" id="screen">
+    <div class="wrap screen-grid">
+      <div class="screen-text">
+        <h2 class="head" data-reveal>Click, scroll<br> and type on it</h2>
+        <p class="lead" data-reveal>The whole phone opens in its own window, and your mouse and keyboard work on it.</p>
+        <dl>
+          <div data-reveal><dt>Over <span class="nb">Wi-Fi</span></dt><dd>No cable and no developer settings. Put both on the same network.</dd></div>
+          <div data-reveal><dt>Over a cable</dt><dd>The steadier picture, also for games. It needs USB debugging on the phone and Android’s adb tool on the Mac.</dd></div>
+          <div data-reveal><dt>Only when you agree</dt><dd>The phone asks each time, and the view starts after you tap Allow.</dd></div>
+        </dl>
+      </div>
+      <img class="tall" data-reveal src="img/ask.webp" width="720" height="1600" loading="lazy" alt="The phone asking: Show this screen on your Mac? Don’t allow, or Allow">
+      <img class="tall low" data-reveal src="img/live.webp" width="720" height="1614" loading="lazy" alt="The same phone screen, now live on the Mac">
+    </div>
+  </section>
+
+  <section class="section wrap" id="more">
+    <div class="board">
+      <div class="tile t-head"><h2 class="head" data-reveal>Small things you use all day</h2></div>
+      <figure class="tile t-sound" data-reveal>
+        <img src="img/sound.webp" width="510" height="330" loading="lazy" alt="Sound controls: Ring, Vibrate, Silent, and Listen on Phone">
+        <figcaption><strong>Sound</strong>Switch to silent from the Mac, or play the phone’s music on the Mac’s speakers.</figcaption>
+      </figure>
+      <figure class="tile t-copy" data-reveal>
+        <div class="keys" data-ui aria-hidden="true"><kbd>⌘</kbd><kbd>C</kbd></div>
+        <figcaption><strong>One clipboard</strong>Copy on the Mac, paste on the phone. Send text and pictures back with Share.</figcaption>
+      </figure>
+      <figure class="tile t-pick" data-reveal>
+        <img src="img/grid.webp" width="1080" height="1000" loading="lazy" alt="Rows of photos from the phone">
+        <figcaption><strong>Drag to scroll</strong>Lists and photos move under the mouse as they do under a finger.</figcaption>
+      </figure>
+      <figure class="tile t-switches" data-reveal>
+        <img src="img/switches.webp" width="968" height="520" loading="lazy" alt="Switches on the phone for Photos and Messages">
+        <figcaption><strong>A switch for each feature</strong>Turn off calls and keep photos. You decide on the phone.</figcaption>
+      </figure>
+      <figure class="tile t-status" data-reveal>
+        <img src="img/status.webp" width="510" height="210" loading="lazy" alt="Pixel 9, connected, battery full, with a Disconnect button">
+        <figcaption><strong>Disconnect, not forget</strong>The phone stays saved until you remove it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap setup" id="setup">
+    <h2 class="head big" data-reveal>Set up once</h2>
+    <ol class="bar">
+      <li data-reveal><strong>Install</strong><span>Put one app on the Mac and one on the phone.</span></li>
+      <li data-reveal style="transition-delay:80ms"><strong>Scan</strong><span>Point the phone at the code on the Mac. No account to make.</span></li>
+      <li data-reveal style="transition-delay:160ms"><strong>Leave it running</strong><span>They find each other again by themselves, at home over <span class="nb">Wi-Fi</span> and elsewhere over any internet connection.</span></li>
+    </ol>
+  </section>
+
+  <section class="section wrap questions" id="questions">
+    <h2 class="head" data-reveal>Before you install</h2>
+    <div class="faq">
+      <details name="faq" open><summary>Do both need the same <span class="nb">Wi-Fi</span>?</summary><p>No. Notifications, texts, photos, files, calls and the clipboard work over any internet connection. The live screen and the phone’s sound need the same <span class="nb">Wi-Fi</span> or a cable.</p></details>
+      <details name="faq"><summary>Which versions does it need?</summary><p>macOS 15 or later, on Apple silicon or Intel, and Android 11 or later.</p></details>
+      <details name="faq"><summary>My Mac says it can’t check the app</summary><p>OpenMacLink isn’t registered with Apple yet. Open it once, close the message, then go to System Settings, Privacy &amp; Security, and choose Open Anyway. You do this one time.</p></details>
+      <details name="faq"><summary>Why does Android warn me?</summary><p>The app comes from this page instead of the Play Store, so Android asks you to allow the install. If a permission is greyed out later, open App info for OpenMacLink, tap the menu, then Allow restricted settings.</p></details>
+      <details name="faq"><summary>My banking app won’t open</summary><p>Some banks refuse to run beside apps installed outside the Play Store, or while an accessibility service or USB debugging is on. Turn off Control from your Mac on the phone, and USB debugging if you used the cable. If the bank still objects, it may not accept apps from outside the Play Store at all.</p></details>
+      <details name="faq"><summary>Who can read what I send?</summary><p>Your phone and your Mac. The connection is encrypted between the two. Away from home it passes through a relay, which cannot read it.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="download">
+    <div class="wrap get-grid">
+      <div class="get-text">
+        <h2 class="head big" data-reveal>Get both apps</h2>
+        <div class="pair">
+          <div data-reveal><a class="button dark" href="download/OpenMacLink.dmg" download>Download for Mac</a><p>macOS 15 or later. 4.6&nbsp;MB</p></div>
+          <div data-reveal><a class="button dark" href="download/OpenMacLink.apk" download>Download for Android</a><p>Android 11 or later. 24&nbsp;MB</p></div>
+        </div>
+      </div>
+      <img class="tall" src="img/phone.webp" width="720" height="1560" loading="lazy" data-reveal alt="OpenMacLink on the phone: a MacBook Pro, connected, and switches for what the Mac can use">
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 1400 330" role="img" aria-label="A laptop with a phone standing in front of it">
+      <rect x="0" y="286" width="1090" height="44" rx="22" fill="#a1ffcb"/>
+      <path d="M90 48a48 48 0 0 1 48-48h814a48 48 0 0 1 48 48v234H90z" fill="#fff"/>
+      <rect x="150" y="54" width="210" height="228" fill="#232323"/><rect x="364" y="54" width="576" height="54" fill="#232323"/><rect x="364" y="112" width="286" height="170" fill="#a1ffcb"/><rect x="654" y="112" width="286" height="170" fill="#232323"/>
+      <path d="M1096 48a48 48 0 0 1 48-48h208a48 48 0 0 1 48 48v282h-304z" fill="#a1ffcb"/><rect x="1132" y="40" width="232" height="290" fill="#232323"/><circle cx="1248" cy="78" r="12" fill="#a1ffcb"/>
+    </svg>
+    <div class="foot-row">
+      <p class="foot-brand">OpenMacLink</p>
+      <nav aria-label="Footer"><a class="link" href="#inside">Inside</a><a class="link" href="#screen">Screen</a><a class="link" href="#setup">Setup</a><a class="link" href="#questions">Questions</a></nav>
+      <a class="button" href="#download">Download</a>
+    </div>
+    <p class="legal">The names and messages in the pictures are samples. The photos in them are CC0, from rawpixel, Wikimedia Commons and the WordPress Photo Directory. The cable view uses <a class="link-plain" href="https://github.com/Genymobile/scrcpy">scrcpy</a>, under the Apache 2.0 licence. OpenMacLink is not affiliated with Apple or Google.</p>
+  </div>
+</footer>
+<script src="base.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

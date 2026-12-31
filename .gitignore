@@ -1,0 +1,6 @@
+.taste-skill/
+.wrangler/
+node_modules/
+.DS_Store
+# The installers live in GitHub Releases. These copies are for trying the page on this Mac.
+public/download/
