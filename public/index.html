@@ -3,115 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1030">
 <title>OpenMacLink: your Android phone, on your Mac</title>
-<meta name="description" content="Read notifications, answer texts, save photos and use your Android phone's screen from your Mac.">
+<meta name="description" content="Read notifications, answer texts, save photos and use your Android phone’s screen from your Mac.">
 <meta property="og:title" content="OpenMacLink">
 <meta property="og:description" content="Your Android phone, on your Mac.">
 <link rel="icon" href="favicon.png">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="top wrap">
+<header class="top">
   <a class="brand" href="#top"><img src="img/icon.webp" width="256" height="256" alt="">OpenMacLink</a>
-  <nav aria-label="Main">
-    <a class="link" href="#inside">Inside</a>
-    <a class="link" href="#screen">Screen</a>
-    <a class="link" href="#setup">Setup</a>
-    <a class="link" href="#questions">Questions</a>
-    <a class="link" href="#download">Download</a>
-  </nav>
+  <nav aria-label="Main"><a href="#inside">Inside</a><a href="#screen">Screen</a><a href="#setup">Setup</a><a href="#questions">Questions</a><a class="go" href="#download">Download</a></nav>
 </header>
 
 <main id="top">
   <section class="hero wrap">
-    <div class="hero-text">
-      <h1 class="display"><span data-rise>Your phone,</span> <span data-rise style="--i:1">on your Mac</span></h1>
-      <p class="lead" data-rise style="--i:2">OpenMacLink puts your Android phone’s notifications, texts, photos, files and screen in one Mac window.</p>
-      <p class="actions" data-rise style="--i:3">
-        <a class="button" href="download/OpenMacLink.dmg" download>Download for Mac</a>
-        <a class="link-plain" href="download/OpenMacLink.apk" download>Get the Android app</a>
-      </p>
-    </div>
-    <div class="stage">
-      <div class="opening"><img class="window" src="img/notifications.webp" width="2160" height="1360" fetchpriority="high" alt="OpenMacLink on a Mac: a missed call and two texts from a Pixel 9, with a reply field under each text"></div>
-      <img class="handset" src="img/live.webp" width="720" height="1614" fetchpriority="high" data-rise style="--i:5" alt="The phone’s own home screen, live in a small Mac window">
+    <h1 class="rise">Your phone,<br> on your Mac</h1>
+    <p class="lead rise" style="--i:1">OpenMacLink puts your Android phone’s notifications, texts, photos, files and screen in one Mac window.</p>
+    <p class="actions rise" style="--i:2"><a class="button" href="download/OpenMacLink.dmg" download>Download for Mac</a><a class="button glass" href="download/OpenMacLink.apk" download>Download for Android</a></p>
+    <div class="duo rise" style="--i:3">
+      <img class="window" src="img/messages.webp" width="2160" height="1360" fetchpriority="high" alt="OpenMacLink on a Mac, with a conversation from the phone open">
+      <img class="handset" src="img/live.webp" width="720" height="1614" fetchpriority="high" alt="The phone’s home screen, live in its own small window">
     </div>
   </section>
 
-  <section class="inside wrap section" id="inside">
-    <h2 class="head" data-reveal>Pick a tab, see your phone</h2>
-    <div class="tabs" role="tablist" aria-label="What OpenMacLink shows">
+  <section class="wrap inside" id="inside">
+    <h2 data-reveal>Everything on it, a tab away</h2>
+    <div class="tabs" role="tablist" aria-label="What OpenMacLink shows" data-reveal>
+      <b class="pill" aria-hidden="true"></b>
       <button role="tab" id="t-photos" aria-controls="view" aria-selected="true" data-img="photos" data-fact="Newest first. Hold and drag to select many, then save them all to your Mac.">Photos</button>
-      <button role="tab" id="t-messages" aria-controls="view" aria-selected="false" tabindex="-1" data-img="messages" data-fact="Read and send SMS from your own number, with names from your contacts. Your carrier’s prices apply.">Messages</button>
-      <button role="tab" id="t-notifications" aria-controls="view" aria-selected="false" tabindex="-1" data-img="notifications" data-fact="Reply where the app allows it, open one on the phone, or clear it from both.">Notifications</button>
-      <button role="tab" id="t-files" aria-controls="view" aria-selected="false" tabindex="-1" data-img="files" data-fact="Browse the phone’s storage and copy files in both directions. The back button on your mouse works.">Files</button>
-      <button role="tab" id="t-calls" aria-controls="view" aria-selected="false" tabindex="-1" data-img="call" data-fact="See who is calling, then answer or decline. You talk on the phone itself.">Calls</button>
-      <button role="tab" id="t-apps" aria-controls="view" aria-selected="false" tabindex="-1" data-img="apps" data-fact="Every app on the phone. Click one and it opens there.">Apps</button>
+      <button role="tab" id="t-messages" aria-controls="view" aria-selected="false" tabindex=-1 data-img="messages" data-fact="Read and send SMS from your own number, with names from your contacts.">Messages</button>
+      <button role="tab" id="t-notifications" aria-controls="view" aria-selected="false" tabindex=-1 data-img="notifications" data-fact="Reply where the app allows it, open one on the phone, or clear it from both.">Notifications</button>
+      <button role="tab" id="t-files" aria-controls="view" aria-selected="false" tabindex=-1 data-img="files" data-fact="Browse the phone’s storage and copy files in both directions.">Files</button>
+      <button role="tab" id="t-calls" aria-controls="view" aria-selected="false" tabindex=-1 data-img="call" data-fact="See who is calling, then answer or decline. You talk on the phone itself.">Calls</button>
+      <button role="tab" id="t-apps" aria-controls="view" aria-selected="false" tabindex=-1 data-img="apps" data-fact="Every app on the phone. Click one and it opens there.">Apps</button>
     </div>
-    <div class="view" id="view" role="tabpanel" aria-labelledby="t-photos">
-      <img id="shot" src="img/photos.webp" width="2160" height="1360" alt="The Photos tab on the Mac">
+    <div class="view" id="view" role="tabpanel" aria-labelledby="t-photos" data-reveal>
       <p id="fact" aria-live="polite">Newest first. Hold and drag to select many, then save them all to your Mac.</p>
+      <div class="shots"><img class="window" src="img/photos.webp" width="2160" height="1360" alt="The Photos tab on the Mac"></div>
     </div>
   </section>
 
-  <section class="screen" id="screen">
-    <div class="wrap screen-grid">
-      <div class="screen-text">
-        <h2 class="head" data-reveal>Click, scroll<br> and type on it</h2>
-        <p class="lead" data-reveal>The whole phone opens in its own window, and your mouse and keyboard work on it.</p>
-        <dl>
-          <div data-reveal><dt>Over <span class="nb">Wi-Fi</span></dt><dd>No cable and no developer settings. Put both on the same network.</dd></div>
-          <div data-reveal><dt>Over a cable</dt><dd>The steadier picture, also for games. It needs USB debugging on the phone and Android’s adb tool on the Mac.</dd></div>
-          <div data-reveal><dt>Only when you agree</dt><dd>The phone asks each time, and the view starts after you tap Allow.</dd></div>
-        </dl>
-      </div>
-      <img class="tall" data-reveal src="img/ask.webp" width="720" height="1600" loading="lazy" alt="The phone asking: Show this screen on your Mac? Don’t allow, or Allow">
-      <img class="tall low" data-reveal src="img/live.webp" width="720" height="1614" loading="lazy" alt="The same phone screen, now live on the Mac">
-    </div>
-  </section>
-
-  <section class="section wrap" id="more">
-    <div class="board">
-      <div class="tile t-head"><h2 class="head" data-reveal>Small things you use all day</h2></div>
-      <figure class="tile t-sound" data-reveal>
-        <img src="img/sound.webp" width="510" height="330" loading="lazy" alt="Sound controls: Ring, Vibrate, Silent, and Listen on Phone">
-        <figcaption><strong>Sound</strong>Switch to silent from the Mac, or play the phone’s music on the Mac’s speakers.</figcaption>
-      </figure>
-      <figure class="tile t-copy" data-reveal>
-        <div class="keys" data-ui aria-hidden="true"><kbd>⌘</kbd><kbd>C</kbd></div>
-        <figcaption><strong>One clipboard</strong>Copy on the Mac, paste on the phone. Send text and pictures back with Share.</figcaption>
-      </figure>
-      <figure class="tile t-pick" data-reveal>
-        <img src="img/grid.webp" width="1080" height="1000" loading="lazy" alt="Rows of photos from the phone">
-        <figcaption><strong>Drag to scroll</strong>Lists and photos move under the mouse as they do under a finger.</figcaption>
-      </figure>
-      <figure class="tile t-switches" data-reveal>
-        <img src="img/switches.webp" width="968" height="520" loading="lazy" alt="Switches on the phone for Photos and Messages">
-        <figcaption><strong>A switch for each feature</strong>Turn off calls and keep photos. You decide on the phone.</figcaption>
-      </figure>
-      <figure class="tile t-status" data-reveal>
-        <img src="img/status.webp" width="510" height="210" loading="lazy" alt="Pixel 9, connected, battery full, with a Disconnect button">
-        <figcaption><strong>Disconnect, not forget</strong>The phone stays saved until you remove it.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section wrap setup" id="setup">
-    <h2 class="head big" data-reveal>Set up once</h2>
-    <ol class="bar">
-      <li data-reveal><strong>Install</strong><span>Put one app on the Mac and one on the phone.</span></li>
-      <li data-reveal style="transition-delay:80ms"><strong>Scan</strong><span>Point the phone at the code on the Mac. No account to make.</span></li>
-      <li data-reveal style="transition-delay:160ms"><strong>Leave it running</strong><span>They find each other again by themselves, at home over <span class="nb">Wi-Fi</span> and elsewhere over any internet connection.</span></li>
+  <section class="wrap screen" id="screen">
+    <h2 data-reveal>Click, scroll and type on it</h2>
+    <p class="lead" data-reveal>The whole phone opens in its own window. Your mouse and keyboard do the rest.</p>
+    <ol class="steps">
+      <li data-reveal><img src="img/choose.webp" width="720" height="1614" loading="lazy" alt="The Mac asks: How do you want to connect? Wi-Fi or Cable"><h3>Choose Wi-Fi or a cable</h3><p>Wi-Fi needs no setup. A cable gives a steadier picture, and needs USB debugging and Android’s adb tool.</p></li>
+      <li data-reveal style="--i:1"><img src="img/ask.webp" width="720" height="1600" loading="lazy" alt="The phone asks: Show this screen on your Mac?"><h3>Say yes on the phone</h3><p>It asks every time. Nothing is shown until you tap Allow.</p></li>
+      <li data-reveal style="--i:2"><img src="img/typing.webp" width="720" height="1614" loading="lazy" alt="On the Mac, a reply being typed into the phone’s Messages app"><h3>Use it from the Mac</h3><p>This reply was typed on the Mac’s keyboard, straight into the phone.</p></li>
     </ol>
   </section>
 
-  <section class="section wrap questions" id="questions">
-    <h2 class="head" data-reveal>Before you install</h2>
+  <section class="wrap" id="more">
+    <h2 data-reveal>Small things you use all day</h2>
+    <div class="cards">
+      <article class="card sound" data-reveal>
+        <div class="demo">
+          <div class="seg" role="radiogroup" aria-label="Try it: sound mode"><b class="pill" aria-hidden="true"></b>
+            <button role="radio" aria-checked="true"><svg viewBox="0 0 24 24"><path d="M12 2.5a6 6 0 0 0-6 6v3.6L4.3 15.600c-.5 1 .1 1.900 1.200 1.900h13c1.100 0 1.700-.9 1.200-1.900L18 12.100V8.500a6 6 0 0 0-6-6zM9.500 19a2.600 2.600 0 0 0 5 0z"/></svg>Ring</button><button role="radio" aria-checked="false"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9 3.500h6A1.500 1.500 0 0 1 16.500 5v14a1.500 1.500 0 0 1-1.500 1.500H9A1.500 1.500 0 0 1 7.500 19V5A1.500 1.500 0 0 1 9 3.500zM9.300 6v11h5.400V6z"/><path d="M4 8.500v7M20 8.500v7M1.800 10.300v3.400M22.200 10.300v3.400" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/></svg>Vibrate</button><button role="radio" aria-checked="false"><svg viewBox="0 0 24 24"><path d="M12 2.5a6 6 0 0 0-6 6v3.6L4.3 15.600c-.5 1 .1 1.900 1.200 1.900h13c1.100 0 1.700-.9 1.200-1.900L18 12.100V8.500a6 6 0 0 0-6-6zM9.500 19a2.600 2.600 0 0 0 5 0z"/><path d="M3.500 3l17 18" stroke="var(--card)" stroke-width="4.500"/><path d="M3.500 3l17 18" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>Silent</button></div>
+          <div class="listen"><span>Listen on</span><div class="seg small" role="radiogroup" aria-label="Try it: listen on"><b class="pill" aria-hidden="true"></b><button role="radio" aria-checked="false">Phone</button><button role="radio" aria-checked="true">Mac</button></div></div>
+        </div>
+        <h3>Sound</h3><p>Switch to silent from the Mac, or play the phone’s music on the Mac’s speakers.</p>
+      </article>
+      <article class="card" data-reveal style="--i:1">
+        <div class="demo switches"><label class="row"><i class="ic" style="background:#2e9e5b"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm.500 13h13l-4.300-5.700-3.200 4.100-2.200-2.600z"/></svg></i><span>Photos</span><input type="checkbox" role="switch" checked></label><label class="row"><i class="ic" style="background:#2f7de1"><svg viewBox="0 0 24 24"><path d="M4.500 3.500h15A1.500 1.500 0 0 1 21 5v11a1.500 1.500 0 0 1-1.500 1.500H8L3 21.500V5a1.500 1.500 0 0 1 1.500-1.500z"/></svg></i><span>Messages</span><input type="checkbox" role="switch" checked></label><label class="row"><i class="ic" style="background:#12897b"><svg viewBox="0 0 24 24"><path d="M6.600 3l3 .7 1.400 4.200-2 1.700a12 12 0 0 0 5.400 5.400l1.700-2 4.200 1.400.7 3c0 1.700-1.300 3.600-3.300 3.600C10 21 3 14 3 6.300 3 4.300 4.900 3 6.600 3z"/></svg></i><span>Calls</span><input type="checkbox" role="switch"></label></div>
+        <h3>A switch for each feature</h3><p>Turn off calls and keep photos. You decide on the phone.</p>
+      </article>
+      <article class="card" data-reveal>
+        <div class="demo clip"><span class="note">Platform 4, 8.40</span><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12h108M100 4l10 8-10 8" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x2="120"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#19d3f3"/></linearGradient></defs></svg><span class="note phone">Platform 4, 8.40</span></div>
+        <h3>One clipboard</h3><p>Copy on the Mac, paste on the phone. Send text and pictures back with Share.</p>
+      </article>
+      <article class="card" data-reveal style="--i:1">
+        <div class="demo saved"><img src="img/live.webp" width="720" height="1614" loading="lazy" alt=""><div><strong>Pixel 9</strong><span class="state" aria-live="polite">Connected</span></div><button class="button glass" id="dis">Disconnect</button></div>
+        <h3>Disconnect keeps it saved</h3><p>Take a break and connect again with one click. The phone stays until you remove it.</p>
+      </article>
+      <article class="card wide" data-reveal>
+        <div class="strip" aria-hidden="true"><div><img src="img/p/1.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/2.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/3.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/4.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/5.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/6.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/7.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/8.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/9.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/10.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/1.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/2.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/3.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/4.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/5.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/6.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/7.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/8.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/9.webp" width="440" height="440" alt="" draggable="false"><img src="img/p/10.webp" width="440" height="440" alt="" draggable="false"></div></div>
+        <h3>Drag, like on the phone</h3><p>Lists and photos move under the mouse as they do under a finger.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="setup">
+    <h2 data-reveal>Set up once</h2>
+    <ol class="setup">
+      <li data-reveal><h3>Install</h3><p>One app on the Mac, one on the phone.</p></li>
+      <li data-reveal style="--i:1"><h3>Scan</h3><p>Point the phone at the code on the Mac. There is no account to make.</p></li>
+      <li data-reveal style="--i:2"><h3>Leave it running</h3><p>They find each other by themselves, at home over <span class="nb">Wi-Fi</span> and elsewhere over any internet connection.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap questions" id="questions">
+    <h2 data-reveal>Before you install</h2>
     <div class="faq">
       <details name="faq" open><summary>Do both need the same <span class="nb">Wi-Fi</span>?</summary><p>No. Notifications, texts, photos, files, calls and the clipboard work over any internet connection. The live screen and the phone’s sound need the same <span class="nb">Wi-Fi</span> or a cable.</p></details>
       <details name="faq"><summary>Which versions does it need?</summary><p>macOS 15 or later, on Apple silicon or Intel, and Android 11 or later.</p></details>
@@ -122,37 +107,16 @@
     </div>
   </section>
 
-  <section class="get" id="download">
-    <div class="wrap get-grid">
-      <div class="get-text">
-        <h2 class="head big" data-reveal>Get both apps</h2>
-        <div class="pair">
-          <div data-reveal><a class="button dark" href="download/OpenMacLink.dmg" download>Download for Mac</a><p>macOS 15 or later. 4.6&nbsp;MB</p></div>
-          <div data-reveal><a class="button dark" href="download/OpenMacLink.apk" download>Download for Android</a><p>Android 11 or later. 24&nbsp;MB</p></div>
-        </div>
-      </div>
-      <img class="tall" src="img/phone.webp" width="720" height="1560" loading="lazy" data-reveal alt="OpenMacLink on the phone: a MacBook Pro, connected, and switches for what the Mac can use">
+  <section class="wrap" id="download">
+    <div class="get" data-reveal>
+      <img src="img/icon.webp" width="256" height="256" alt="">
+      <h2>Get both apps</h2>
+      <div class="pair"><div><a class="button white" href="download/OpenMacLink.dmg" download>Download for Mac</a><p>macOS 15 or later. 4.6&nbsp;MB</p></div><div><a class="button white" href="download/OpenMacLink.apk" download>Download for Android</a><p>Android 11 or later. 24&nbsp;MB</p></div></div>
     </div>
   </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <svg class="mark" viewBox="0 0 1400 330" role="img" aria-label="A laptop with a phone standing in front of it">
-      <rect x="0" y="286" width="1090" height="44" rx="22" fill="#a1ffcb"/>
-      <path d="M90 48a48 48 0 0 1 48-48h814a48 48 0 0 1 48 48v234H90z" fill="#fff"/>
-      <rect x="150" y="54" width="210" height="228" fill="#232323"/><rect x="364" y="54" width="576" height="54" fill="#232323"/><rect x="364" y="112" width="286" height="170" fill="#a1ffcb"/><rect x="654" y="112" width="286" height="170" fill="#232323"/>
-      <path d="M1096 48a48 48 0 0 1 48-48h208a48 48 0 0 1 48 48v282h-304z" fill="#a1ffcb"/><rect x="1132" y="40" width="232" height="290" fill="#232323"/><circle cx="1248" cy="78" r="12" fill="#a1ffcb"/>
-    </svg>
-    <div class="foot-row">
-      <p class="foot-brand">OpenMacLink</p>
-      <nav aria-label="Footer"><a class="link" href="#inside">Inside</a><a class="link" href="#screen">Screen</a><a class="link" href="#setup">Setup</a><a class="link" href="#questions">Questions</a></nav>
-      <a class="button" href="#download">Download</a>
-    </div>
-    <p class="legal">The names and messages in the pictures are samples. The photos in them are CC0, from rawpixel, Wikimedia Commons and the WordPress Photo Directory. The cable view uses <a class="link-plain" href="https://github.com/Genymobile/scrcpy">scrcpy</a>, under the Apache 2.0 licence. OpenMacLink is not affiliated with Apple or Google.</p>
-  </div>
-</footer>
-<script src="base.js"></script>
+<footer class="wrap"><p class="legal">The names and messages in the pictures are samples. The photos in them are CC0, from rawpixel, Wikimedia Commons and the WordPress Photo Directory. The cable view uses <a class="link-plain" href="https://github.com/Genymobile/scrcpy">scrcpy</a>, under the Apache 2.0 licence. OpenMacLink is not affiliated with Apple or Google.</p></footer>
 <script src="site.js"></script>
 </body>
 </html>
